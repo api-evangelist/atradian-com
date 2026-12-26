@@ -64,5 +64,127 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Atradian is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://atradian.com/
+Atradian provides an AI‑powered portfolio monitoring and market research platform. Users can upload broker holdings via screenshots or CSV files without logging into their broker, and receive a free Portfolio X‑Ray with ETF look‑through across 60+ exchanges, daily rule checks, stock scoring, market regime analysis, and classified news. The service integrates with Claude, ChatGPT and other AI agents via an MCP server, offering free and paid plans.
+
+**Areas:** Investment Research · ETF Analysis · AI Assistant · Community · Opportunity Chains
+
+## Atradian on APIs.io
+
+Everything profiled for Atradian is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/atradian-com/](https://apis.io/providers/atradian-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Atradian API](https://apis.io/apis/atradian-com/atradian-api/) — Atradian provides AI‑powered market research APIs accessible via its developer portal.
+- [Atradian API](https://apis.io/apis/atradian-com/atradian-com-api/) — Atradian API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-26); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [PostApiMcpRequest](https://apis.io/schemas/atradian-com/atradian-com-post-api-mcp-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Atradian Com Context](https://apis.io/jsonld/atradian-com/atradian-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Atradian API Rules](https://apis.io/rules/atradian-com/atradian-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Atradian Domain Security](https://apis.io/security/atradian-com/atradian-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Atradian Plans Pricing](https://apis.io/plans/atradian-com/atradian-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://atradian.com/)
+- [Pricing](https://www.atradian.com/pricing)
+- [Blog](https://www.atradian.com/blog)
+- [Terms of service](https://www.atradian.com/terms)
+- [Privacy policy](https://www.atradian.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 43.0** — developing · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 53.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 11.6 |
+| Access clarity | 59.1 |
+
+**Agent readiness 22.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 18.8** — Securities & Market Data
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/atradian-com/](https://apis.io/providers/atradian-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Atradian: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/atradian-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
